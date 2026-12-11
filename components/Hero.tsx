@@ -37,7 +37,7 @@ export default function Hero() {
         className="absolute inset-0 z-0 origin-center"
       >
         <Image
-          src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=2000&q=85"
+          src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=1400&q=75"
           alt="Luxury living room featuring Sant Krupa handcrafted hanging swing"
           fill
           priority

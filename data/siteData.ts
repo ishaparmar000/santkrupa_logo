@@ -155,7 +155,7 @@ export const PRODUCTS: SwingProduct[] = [
     category: "outdoor",
     categoryLabel: "Standalone Swings",
     //price: "₹42,000",
-    image: "/images/jhula_1.png",
+    image: "/images/jhula_1.jpg",
     images: [
       "/images/jhula_1.png",
       "/images/jhula_1.1.png",

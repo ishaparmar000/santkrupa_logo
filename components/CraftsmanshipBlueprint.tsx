@@ -126,9 +126,10 @@ export default function CraftsmanshipBlueprint() {
             {/* Left Blueprint Graphic / Visual */}
             <div className="lg:col-span-7 relative h-72 sm:h-96 rounded-2xl overflow-hidden border border-white/10 bg-[#121110]">
               <Image
-                src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80"
+                src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=900&q=75"
                 alt="Precision engineering blueprint of Sant Krupa swing fabrication"
                 fill
+                loading="lazy"
                 className="object-cover object-center opacity-70 contrast-125"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-[#141312] via-transparent to-transparent" />

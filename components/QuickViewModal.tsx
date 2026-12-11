@@ -35,7 +35,7 @@ export default function QuickViewModal({ product, onClose }: QuickViewModalProps
 
         <div className="grid grid-cols-1 md:grid-cols-2">
           {/* Product Image Column */}
-          <div className="relative min-h-[300px] md:min-h-full bg-sand-100">
+          <div className="relative h-[320px] md:h-full md:min-h-[420px] bg-sand-100">
             <ProductImageCarousel
               image={product.image}
               images={product.images}

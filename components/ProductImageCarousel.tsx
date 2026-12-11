@@ -72,6 +72,9 @@ export default function ProductImageCarousel({
         src={imageList[safeIndex]}
         alt={hasMultiple ? `${alt} - view ${safeIndex + 1}` : alt}
         fill
+        sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+        loading="lazy"
+        decoding="async"
         className={imageClassName}
       />
 
