@@ -21,26 +21,26 @@ export default function CraftsmanshipBlueprint() {
 
   const blueprintHotspots = [
     {
-      title: "Silent Twin Japanese Bearings",
-      category: "Suspension Pivot",
+      title: "Silent Sealed Bearings",
+      category: "Smooth Motion",
       desc: "Hermetically sealed chrome steel ball bearings packed with synthetic marine grease ensure zero squeaking, zero binding, and 100% fluid rotational swing.",
       icon: RotateCcw,
     },
     {
-      title: "IS-2062 High-Tensile Structural Hollow Sections",
-      category: "Chassis & Core",
+      title: "Heavy-Duty Steel Frame",
+      category: "Strong Body",
       desc: "Laser-cut 2.5mm heavy-gauge steel framework with internal diagonal reinforcement trusses tested to 500kg dynamic stress limits.",
       icon: Scale,
     },
     {
-      title: "M12 Hilti Expansion Anchor Mounting Assembly",
-      category: "Ceiling Anchoring",
+      title: "Safe Ceiling Hooks",
+      category: "Ceiling Fitting",
       desc: "Engineered 8mm steel distribution plate with rubber isolation bushings to absorb cyclic oscillation forces and protect false ceilings.",
       icon: ShieldCheck,
     },
     {
-      title: "7-Tank Thermoset Powder Polymerization",
-      category: "Surface Shield",
+      title: "Rust-Proof Powder Finish",
+      category: "Long-Lasting Coat",
       desc: "Multi-stage zinc phosphate immersion followed by electrostatic robotic powder deposition and 200°C furnace baking for ultimate rust immunity.",
       icon: Layers,
     },
@@ -69,7 +69,7 @@ export default function CraftsmanshipBlueprint() {
             className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-gold-500/10 border border-gold-400/30 text-gold-300 text-xs font-semibold tracking-wider uppercase mb-3"
           >
             <Cpu className="w-3.5 h-3.5 text-gold-400" />
-            <span>Structural Engineering & Safety Standards</span>
+            <span>Strength &amp; Safety</span>
           </motion.div>
           <motion.h2
             initial={{ opacity: 0, y: 20 }}
@@ -78,7 +78,7 @@ export default function CraftsmanshipBlueprint() {
             transition={{ delay: 0.1 }}
             className="font-serif text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight text-[#FDFBF7]"
           >
-            The Sant Krupa Craftsmanship Blueprint
+            Built for Complete Safety &amp; Strength
           </motion.h2>
           <motion.p
             initial={{ opacity: 0, y: 20 }}
@@ -87,7 +87,7 @@ export default function CraftsmanshipBlueprint() {
             transition={{ delay: 0.2 }}
             className="mt-4 text-base sm:text-lg text-sand-300 font-light leading-relaxed"
           >
-            Where artisanal metallurgy meets modern mechanical safety. Every Sant Krupa jhula undergoes stringent FEA structural simulation and dynamic pull tests before arriving at your doorstep.
+            Strong metal craftsmanship meets everyday safety. Every Sant Krupa swing is load-tested and checked before delivery.
           </motion.p>
         </div>
 
@@ -167,7 +167,7 @@ export default function CraftsmanshipBlueprint() {
             {/* Right Interactive Specifications Tabs */}
             <div className="lg:col-span-5 flex flex-col gap-3">
               <span className="text-xs uppercase tracking-widest text-gold-400 font-semibold">
-                Click To Inspect Critical Modules:
+                Click to Check Each Part:
               </span>
 
               {blueprintHotspots.map((item, index) => {

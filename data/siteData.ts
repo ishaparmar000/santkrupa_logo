@@ -2,10 +2,11 @@ export interface SwingProduct {
   id: string;
   name: string;
   tagline: string;
-  category: "ceiling" | "standalone" | "balcony" | "heritage";
+  category: "indoor" | "outdoor";
   categoryLabel: string;
-  price: string;
+  price?: string;
   image: string;
+  images?: string[];
   loadCapacity: string;
   dimensions: string;
   material: string;
@@ -21,10 +22,10 @@ export const PRODUCTS: SwingProduct[] = [
     id: "royal-mirage",
     name: "The Royal Mirage",
     tagline: "Handcrafted Ceiling Jhula with Antique Brass Chains",
-    category: "ceiling",
+    category: "indoor",
     categoryLabel: "Ceiling Hanging",
-    price: "₹48,500",
-    image: "/images/dji_mimo_20261205_094002_0309_1796460879976_photo.jpg",
+    //price: "₹48,500",
+    image: "/images/jhula_13.png",
     loadCapacity: "450 KG Tested",
     dimensions: "5.5 ft x 2.5 ft x 2 ft",
     material: "Solid Burma Teakwood & Forged Brass",
@@ -43,10 +44,16 @@ export const PRODUCTS: SwingProduct[] = [
     id: "zen-arc",
     name: "The Zen Arc",
     tagline: "Heavy-Duty Self-Standing Arched Garden & Terrace Swing",
-    category: "standalone",
+    category: "outdoor",
     categoryLabel: "Standalone Swings",
-    price: "₹54,000",
-    image: "/images/jhula_1.png",
+    //price: "₹54,000",
+    image: "/images/jhula_3.png",
+    images: [
+      "/images/jhula_3.png",
+      "/images/jhula_3.1.png",
+      "/images/jhula_3.2.png",
+      "/images/jhula_3.3.png",
+    ],
     loadCapacity: "500 KG Tested",
     dimensions: "7 ft (H) x 6.5 ft (W) x 4.5 ft (D)",
     material: "Heavy-Gauge Galvanized Seamless Steel",
@@ -65,10 +72,14 @@ export const PRODUCTS: SwingProduct[] = [
     id: "horizon-nook",
     name: "The Horizon Balcony Nook",
     tagline: "Ultra-Slim Profile Jhula for High-Rise Balconies",
-    category: "balcony",
+    category: "outdoor",
     categoryLabel: "Balcony Series",
-    price: "₹36,000",
-    image: "/images/jhula_1.png",
+    //price: "₹36,000",
+    image: "/images/jhula_11.png",
+    images: [
+      "/images/jhula_11.png",
+      "/images/jhula_11.1.png",
+    ],
     loadCapacity: "380 KG Tested",
     dimensions: "4.5 ft x 2.2 ft x 2 ft",
     material: "Aero-Grade Mild Steel & Natural Rattan Accents",
@@ -87,10 +98,15 @@ export const PRODUCTS: SwingProduct[] = [
     id: "imperial-heritage",
     name: "The Imperial Daybed Jhula",
     tagline: "Deep-Recline 3-Seater Suspended Luxury Daybed",
-    category: "heritage",
+    category: "indoor",
     categoryLabel: "Heritage Brass",
-    price: "₹72,000",
-    image: "/images/jhula_1.png",
+    //price: "₹72,000",
+    image: "/images/jhula_8.png",
+    images: [
+      "/images/jhula_8.png",
+      "/images/jhula_8.1.png",
+      "/images/jhula_8.2.png",
+    ],
     loadCapacity: "550 KG Tested",
     dimensions: "6.5 ft x 3.5 ft x 2.2 ft",
     material: "Royal Brass Pillars & Kiln-Dried Sheesham",
@@ -109,10 +125,15 @@ export const PRODUCTS: SwingProduct[] = [
     id: "minimalist-orbit",
     name: "The Minimalist Orbit",
     tagline: "Contemporary Circular Single-Point Pod Swing",
-    category: "ceiling",
+    category: "indoor",
     categoryLabel: "Ceiling Hanging",
-    price: "₹29,500",
-    image: "/images/jhula_1.png",
+    //price: "₹29,500",
+    image: "/images/jhula_6.png",
+    images: [
+      "/images/jhula_6.png",
+      "/images/jhula_6.1.png",
+      "/images/jhula_6.2.png",
+    ],
     loadCapacity: "300 KG Tested",
     dimensions: "3.5 ft (Dia) x 2 ft (D)",
     material: "Cold-Rolled Seamless Steel Ring & Vegan Suede",
@@ -131,10 +152,14 @@ export const PRODUCTS: SwingProduct[] = [
     id: "verona-terrace",
     name: "The Verona Pergola Swing",
     tagline: "All-Weather Heavy Pergola Suspended Swing",
-    category: "standalone",
+    category: "outdoor",
     categoryLabel: "Standalone Swings",
-    price: "₹42,000",
+    //price: "₹42,000",
     image: "/images/jhula_1.png",
+    images: [
+      "/images/jhula_1.png",
+      "/images/jhula_1.1.png",
+    ],
     loadCapacity: "450 KG Tested",
     dimensions: "5 ft x 2.4 ft x 2.1 ft",
     material: "Treated Composite Teak & Weather-Armor Steel",
@@ -181,8 +206,8 @@ export const CRAFT_SPECS = [
 export const STICKY_STEPS = [
   {
     step: "01",
-    title: "Aerospace TIG Precision Welds",
-    subtitle: "Seamless Structural Integrity",
+    title: "Strong & Smooth Welding",
+    subtitle: "Seamless Steel Strength",
     description:
       "Unlike standard commercial spot welding, every joint on a Sant Krupa frame is meticulously TIG welded by master fabricators with over 15 years of metallurgical experience. Joints are hand-chamfered and ground satin-smooth, ensuring zero sharp burrs and seamless strength that never fractures under cyclic oscillation.",
     spec: "Grade 304 Stainless / IS 2062 Grade High-Tensile Steel",
@@ -191,8 +216,8 @@ export const STICKY_STEPS = [
   },
   {
     step: "02",
-    title: "Forged Brass & SS-304 Heavy Chains",
-    subtitle: "Whisper-Quiet 360° Frictionless Glide",
+    title: "Heavy Brass & Steel Chains",
+    subtitle: "Smooth & Silent Swing Motion",
     description:
       "The soul of a traditional jhula lies in its chain. We hand-cast heavy-gauge solid brass links integrated with sealed stainless-steel ball bearings. Each link undergoes a 600kg pull test before assembly, delivering a rhythmic, velvet glide without metallic grinding or squeaking.",
     spec: "Up to 12mm Solid Brass Links with Sealed Japanese Bearings",
@@ -201,8 +226,8 @@ export const STICKY_STEPS = [
   },
   {
     step: "03",
-    title: "Heavy-Duty Seismic Ceiling Anchors",
-    subtitle: "Engineered For Absolute Peace of Mind",
+    title: "Safe Ceiling Hook Setup",
+    subtitle: "Built for Complete Peace of Mind",
     description:
       "A swing is only as safe as its ceiling anchor. Our proprietary 8mm CNC laser-cut ceiling plates distribute weight evenly across concrete slabs. Anchored using M12 Hilti expansion bolts and rubber vibration dampers, it protects your home's false ceiling while guaranteeing unmatched safety.",
     spec: "Hilti M12 Expansion Anchors with Heavy Rubber Isolators",
@@ -211,8 +236,8 @@ export const STICKY_STEPS = [
   },
   {
     step: "04",
-    title: "Plush High-Resilience Cushioning & Fabrics",
-    subtitle: "Luxury Comfort That Never Sags",
+    title: "Soft, Long-Lasting Cushions",
+    subtitle: "Comfort That Keeps Its Shape",
     description:
       "Relaxation demands superior ergonomics. We combine high-density 40D polyurethane base foam with a 2-inch feather-soft memory foam topper. Upholstered in spill-resistant Belgian chenille, royal velvet, or sun-proof Olefin fabrics that maintain vibrant color for years.",
     spec: "40D High-Resilience Foam + Nanotech Liquid-Repellent Upholstery",

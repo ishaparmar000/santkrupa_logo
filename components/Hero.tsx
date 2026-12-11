@@ -65,7 +65,7 @@ export default function Hero() {
           className="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-white/10 backdrop-blur-md border border-gold-400/30 text-gold-300 text-xs sm:text-sm font-medium tracking-wider uppercase mb-6 shadow-glow"
         >
           <Sparkles className="w-3.5 h-3.5 text-gold-400 animate-spin" style={{ animationDuration: "12s" }} />
-          <span>Master Architectural Metalcraft & Woodwork</span>
+          <span>Strong &amp; Stylish Handmade Swings</span>
           <span className="w-1.5 h-1.5 rounded-full bg-gold-400" />
           <span className="text-sand-200">Since 2011</span>
         </motion.div>
@@ -79,7 +79,7 @@ export default function Hero() {
         >
           Bring Comfort Home with{" "}
           <span className="text-gold-gradient block sm:inline">
-            Premium Crafted Swings
+            Handmade Swings
           </span>
         </motion.h1>
 
@@ -90,7 +90,7 @@ export default function Hero() {
           transition={{ duration: 0.9, delay: 0.4, ease: "easeOut" }}
           className="mt-6 text-base sm:text-lg md:text-xl text-sand-200 max-w-3xl font-light leading-relaxed tracking-wide"
         >
-          Engineered by master fabricators with seamless TIG welds, kiln-dried Burma teakwood, and whisper-silent brass swivel bearings. Elevate your living rooms, balconies, and verandas with heirloom-quality jhulas built to last generations.
+          Made by skilled craftsmen with strong steel joints, solid teakwood, and smooth, silent bearings. Built to bring comfort to your living room, balcony, and garden for years.
         </motion.p>
 
         {/* Primary and Secondary CTA Buttons */}
@@ -104,17 +104,17 @@ export default function Hero() {
             href="#collection"
             className="w-full sm:w-auto px-8 py-4 rounded-full bg-gradient-to-r from-gold-500 via-gold-400 to-gold-600 text-[#181614] font-bold text-sm sm:text-base tracking-wide shadow-xl hover:shadow-glow hover:scale-[1.02] active:scale-[0.98] transition-all duration-300 flex items-center justify-center gap-2 group"
           >
-            <span>Explore Collection</span>
+            <span>See All Swings</span>
             <ArrowDown className="w-4 h-4 transition-transform group-hover:translate-y-0.5" />
           </a>
 
-          <a
+          {/* <a
             href="#customizer"
             className="w-full sm:w-auto px-8 py-4 rounded-full bg-white/10 hover:bg-white/15 backdrop-blur-md border border-sand-300/30 text-sand-100 font-semibold text-sm sm:text-base tracking-wide transition-all duration-300 flex items-center justify-center gap-2 hover:border-gold-400/50"
           >
             <Hammer className="w-4 h-4 text-gold-400" />
             <span>Customise Your Swing</span>
-          </a>
+          </a> */}
         </motion.div>
 
         {/* Trust Badges Strip */}
@@ -130,7 +130,7 @@ export default function Hero() {
             </div>
             <div>
               <p className="text-sm font-bold text-white">500 KG Tested</p>
-              <p className="text-xs text-sand-300">Structural Safety Margin</p>
+              <p className="text-xs text-sand-300">Strong &amp; Safe Load Limit</p>
             </div>
           </div>
 
@@ -140,7 +140,7 @@ export default function Hero() {
             </div>
             <div>
               <p className="text-sm font-bold text-white">10-Year Warranty</p>
-              <p className="text-xs text-sand-300">On Welds & Frame Rigidity</p>
+              <p className="text-xs text-sand-300">On Welding &amp; Frame Strength</p>
             </div>
           </div>
 
@@ -150,7 +150,7 @@ export default function Hero() {
             </div>
             <div>
               <p className="text-sm font-bold text-white">0 dB Silent Glide</p>
-              <p className="text-xs text-sand-300">Sealed Bearing Swivels</p>
+              <p className="text-xs text-sand-300">Smooth Sealed Bearings</p>
             </div>
           </div>
 

@@ -76,19 +76,19 @@ export default function InquirySection() {
         <div className="text-center max-w-3xl mx-auto mb-16">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-sand-200 border border-gold-400/40 text-[#844F19] text-xs font-semibold tracking-wider uppercase mb-3">
             <MessageSquare className="w-3.5 h-3.5 text-gold-600" />
-            <span>Direct Workshop Consultation</span>
+            <span>Contact Us</span>
           </div>
           <h2 className="font-serif text-3xl sm:text-4xl md:text-5xl font-bold text-[#1A1816] tracking-tight">
-            Customise Your Swing With Our Master Fabricator
+            Contact Us &amp; Common Questions
           </h2>
           <p className="mt-4 text-base sm:text-lg text-[#5D5D5D] leading-relaxed font-light">
-            Fill out the details below or connect via WhatsApp. We will provide an estimate, 3D conceptual drawings, and ceiling anchor recommendations within 24 hours.
+            Visit our Ahmedabad workshop, message us on WhatsApp, or check answers to common questions about fitting, weight capacity, and custom sizes.
           </p>
         </div>
 
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
           {/* Left Column: Quick-Inquiry Contact Form (7 Cols) */}
-          <div className="lg:col-span-7 bg-white p-7 sm:p-10 rounded-3xl border border-sand-200/90 shadow-luxury">
+          {/* <div className="lg:col-span-7 bg-white p-7 sm:p-10 rounded-3xl border border-sand-200/90 shadow-luxury">
             {submitted ? (
               <div className="py-12 text-center flex flex-col items-center">
                 <div className="w-16 h-16 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center mb-5 shadow-inner">
@@ -116,7 +116,9 @@ export default function InquirySection() {
                   </button>
                 </div>
               </div>
-            ) : (
+            ) 
+            : 
+            (
               <form onSubmit={handleSubmit} className="space-y-5">
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
                   <div>
@@ -238,15 +240,16 @@ export default function InquirySection() {
                   🔒 Your contact information is never shared. We reply promptly within standard workshop hours.
                 </p>
               </form>
-            )}
-          </div>
+            )
+            }
+          </div> */}
 
-          {/* Right Column: Workshop Details & FAQs (5 Cols) */}
-          <div className="lg:col-span-5 space-y-8">
+          {/* Left Column: Contact & Workshop Details (5 Cols) */}
+          <div className="lg:col-span-5">
             {/* Workshop Address Card */}
             <div className="p-7 rounded-3xl bg-[#242220] text-white border border-gold-500/25 shadow-xl">
               <span className="text-xs uppercase tracking-widest text-gold-400 font-bold block mb-2">
-                Factory & Fabrication Unit
+                Contact Details
               </span>
               <h3 className="font-serif text-2xl font-bold text-[#FDFBF7]">
                 Sant Krupa Fabrication
@@ -304,12 +307,15 @@ export default function InquirySection() {
                 </a>
               </div>
             </div>
+          </div>
 
+          {/* Right Column: FAQs (7 Cols) */}
+          <div className="lg:col-span-7">
             {/* Quick Accordion FAQs */}
             <div className="bg-white p-6 sm:p-7 rounded-3xl border border-sand-200/90 shadow-sm">
-              <h4 className="font-serif text-lg font-bold text-[#1A1816] mb-4">
-                Frequently Asked Fabrication Questions
-              </h4>
+              <h3 className="font-serif text-xl sm:text-2xl font-bold text-[#1A1816] mb-4">
+                Common Questions
+              </h3>
               <div className="space-y-3">
                 {faqs.map((faq, i) => {
                   const isOpen = faqOpen === i;

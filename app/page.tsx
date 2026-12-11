@@ -6,7 +6,6 @@ import Hero from "../components/Hero";
 import ProductGallery from "../components/ProductGallery";
 import CraftsmanshipBlueprint from "../components/CraftsmanshipBlueprint";
 import StickyScrollFeature from "../components/StickyScrollFeature";
-import CustomizerPreview from "../components/CustomizerPreview";
 import CustomerSpaces from "../components/CustomerSpaces";
 import InquirySection from "../components/InquirySection";
 import Footer from "../components/Footer";
@@ -34,9 +33,6 @@ export default function Home() {
 
       {/* The Craftsmanship Blueprint: Safety, 500kg Load Test & Stat Counters */}
       <CraftsmanshipBlueprint />
-
-      {/* Interactive Swing Customizer / Configurator Preview */}
-      <CustomizerPreview />
 
       {/* Customer Spaces: Smooth Infinitely Looping Horizontal Marquee */}
       <CustomerSpaces />

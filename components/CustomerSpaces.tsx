@@ -23,7 +23,7 @@ export default function CustomerSpaces() {
           className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-gold-500/10 border border-gold-400/30 text-gold-300 text-xs font-semibold tracking-wider uppercase mb-3"
         >
           <Heart className="w-3.5 h-3.5 text-gold-400" />
-          <span>Real Homes & Genuine Stories</span>
+          <span>Happy Homes &amp; Reviews</span>
         </motion.div>
         <motion.h2
           initial={{ opacity: 0, y: 20 }}
@@ -32,7 +32,7 @@ export default function CustomerSpaces() {
           transition={{ delay: 0.1 }}
           className="font-serif text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight text-[#FDFBF7]"
         >
-          Cherished in Over 1,200+ Homes Pan-India
+          Loved in 1,200+ Homes Across India
         </motion.h2>
         <motion.p
           initial={{ opacity: 0, y: 20 }}

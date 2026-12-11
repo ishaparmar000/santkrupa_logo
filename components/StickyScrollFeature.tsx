@@ -26,15 +26,15 @@ export default function StickyScrollFeature() {
           <div className="lg:col-span-5 lg:sticky lg:top-28 self-start">
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-sand-200 border border-gold-400/40 text-[#844F19] text-xs font-semibold tracking-wider uppercase mb-4">
               <Hammer className="w-3.5 h-3.5 text-gold-600" />
-              <span>Behind The Art of Fabrication</span>
+              <span>How We Build</span>
             </div>
 
             <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-[#1A1816] tracking-tight leading-[1.18]">
-              Engineered for Generations, Crafted for Pure Bliss
+              Built Strong for Years, Made for Comfort
             </h2>
 
             <p className="mt-5 text-base sm:text-lg text-[#5D5D5D] leading-relaxed font-light">
-              Unlike mass-manufactured flatpack furniture, a swing carries human life in rhythmic motion. At Sant Krupa Fabrication, we treat every swing as a structural engineering masterpiece where metallurgy, acoustic silence, and luxury textiles converge.
+              A home swing carries your family every day. At Sant Krupa Fabrication, we build every swing with strong welding, smooth silent movement, and soft, durable fabrics.
             </p>
 
             {/* Quick Guarantees Box */}
@@ -54,13 +54,13 @@ export default function StickyScrollFeature() {
             </div>
 
             <div className="mt-8 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
-              <a
+              {/* <a
                 href="#customizer"
                 className="px-6 py-3.5 rounded-full bg-[#1A1816] text-[#FDFBF7] hover:bg-gold-600 text-sm font-semibold tracking-wide transition-all duration-300 shadow-md text-center flex items-center justify-center gap-2 group"
               >
                 <span>Design Your Custom Swing</span>
                 <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
-              </a>
+              </a> */}
 
               <a
                 href="https://wa.me/919825081234?text=Hi%20Sant%20Krupa%20Fabrication%2C%20I%20would%20like%20to%20consult%20an%20engineer%20regarding%20swing%20installation"
@@ -68,7 +68,7 @@ export default function StickyScrollFeature() {
                 rel="noopener noreferrer"
                 className="px-6 py-3.5 rounded-full bg-white border border-sand-300 hover:border-gold-400 text-[#4A3525] text-sm font-medium transition-all duration-300 text-center"
               >
-                Talk to an Engineer
+                Talk to Our Team
               </a>
             </div>
           </div>

@@ -34,12 +34,11 @@ export default function Navbar({ onOpenCatalogue }: NavbarProps) {
   }, []);
 
   const navLinks = [
-    { name: "Collection", href: "#collection" },
-    { name: "Craftsmanship", href: "#craftsmanship" },
-    { name: "The Blueprint", href: "#blueprint" },
-    { name: "Customizer", href: "#customizer" },
-    { name: "Customer Spaces", href: "#spaces" },
-    { name: "Inquire", href: "#inquire" },
+    { name: "Our Swings", href: "#collection" },
+    { name: "How It's Made", href: "#craftsmanship" },
+    { name: "Strength & Safety", href: "#blueprint" },
+    { name: "Happy Homes", href: "#spaces" },
+    { name: "Contact Us", href: "#inquire" },
   ];
 
   return (
@@ -50,12 +49,12 @@ export default function Navbar({ onOpenCatalogue }: NavbarProps) {
           <div className="flex items-center gap-2 overflow-hidden text-center w-full md:w-auto">
             <span className="inline-block w-2 h-2 rounded-full bg-gold-400 animate-ping"></span>
             <p className="font-medium tracking-wide">
-              Handcrafted Luxury Jhulas & Swings • 500 KG Certified • Pan-India White-Glove Installation
+              Handmade Swings & Jhulas • 500 KG Tested • All-India Delivery & Fitting
             </p>
           </div>
           <div className="hidden md:flex items-center gap-6 text-xs text-sand-300">
             <span className="flex items-center gap-1.5 hover:text-gold-300 transition-colors">
-              <ShieldCheck className="w-3.5 h-3.5 text-gold-400" /> 10-Year Structural Guarantee
+              <ShieldCheck className="w-3.5 h-3.5 text-gold-400" /> 10-Year Warranty
             </span>
             <a
               href="https://wa.me/919825081234?text=Hi%20Sant%20Krupa%20Fabrication%2C%20I%20am%20interested%20in%20custom%20home%20swings"
@@ -99,7 +98,7 @@ export default function Navbar({ onOpenCatalogue }: NavbarProps) {
                 Sant Krupa
               </span>
               <span className="text-[10px] sm:text-xs tracking-[0.22em] text-[#844F19] uppercase font-semibold">
-                Fabrication • Luxury Jhulas
+                Fabrication 
               </span>
             </div>
           </a>
@@ -127,13 +126,13 @@ export default function Navbar({ onOpenCatalogue }: NavbarProps) {
               <span>View Catalogue</span>
             </button>
 
-            <a
+            {/* <a
               href="#customizer"
               className="inline-flex items-center gap-2 px-4 py-2 text-xs font-semibold rounded-full bg-[#1A1816] text-[#FDFBF7] hover:bg-gold-600 hover:text-white transition-all duration-300 shadow-sm hover:shadow-glow"
             >
               <Sparkles className="w-3.5 h-3.5 text-gold-400" />
               <span>Custom Order</span>
-            </a>
+            </a> */}
           </div>
 
           {/* Mobile Menu Toggle Button */}
@@ -170,7 +169,7 @@ export default function Navbar({ onOpenCatalogue }: NavbarProps) {
                   className="w-full flex items-center justify-center gap-2 py-2.5 rounded-xl border border-gold-400 text-[#4A3525] bg-sand-100 font-medium text-sm"
                 >
                   <FileText className="w-4 h-4 text-gold-600" />
-                  <span>Download Digital Catalogue</span>
+                  <span>Download Catalogue</span>
                 </button>
                 <a
                   href="https://wa.me/919825081234?text=Hi%20Sant%20Krupa%20Fabrication%2C%20I%20am%20interested%20in%20custom%20home%20swings"

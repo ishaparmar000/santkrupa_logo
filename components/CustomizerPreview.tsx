@@ -106,278 +106,278 @@ export default function CustomizerPreview() {
     window.open(`https://wa.me/919825081234?text=${text}`, "_blank");
   };
 
-  return (
-    <section id="customizer" className="py-24 bg-[#FDFBF7] relative">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        {/* Header */}
-        <div className="text-center max-w-3xl mx-auto mb-14">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-sand-200 border border-gold-400/40 text-[#844F19] text-xs font-semibold tracking-wider uppercase mb-3">
-            <Palette className="w-3.5 h-3.5 text-gold-600" />
-            <span>Interactive Swing Configurator</span>
-          </div>
-          <h2 className="font-serif text-3xl sm:text-4xl md:text-5xl font-bold text-[#1A1816] tracking-tight">
-            Tailor-Made to Your Architectural Palette
-          </h2>
-          <p className="mt-4 text-base sm:text-lg text-[#5D5D5D] leading-relaxed font-light">
-            Select your swing frame, finish, base wood, and luxury upholstery to see real-time pricing and send instant specifications to our fabrication floor.
-          </p>
-        </div>
+  // return (
+  //   <section id="customizer" className="py-24 bg-[#FDFBF7] relative">
+  //     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+  //       {/* Header */}
+  //       <div className="text-center max-w-3xl mx-auto mb-14">
+  //         <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-sand-200 border border-gold-400/40 text-[#844F19] text-xs font-semibold tracking-wider uppercase mb-3">
+  //           <Palette className="w-3.5 h-3.5 text-gold-600" />
+  //           <span>Interactive Swing Configurator</span>
+  //         </div>
+  //         <h2 className="font-serif text-3xl sm:text-4xl md:text-5xl font-bold text-[#1A1816] tracking-tight">
+  //           Tailor-Made to Your Architectural Palette
+  //         </h2>
+  //         <p className="mt-4 text-base sm:text-lg text-[#5D5D5D] leading-relaxed font-light">
+  //           Select your swing frame, finish, base wood, and luxury upholstery to see real-time pricing and send instant specifications to our fabrication floor.
+  //         </p>
+  //       </div>
 
-        {/* Configurator Grid */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
-          {/* Left Customization Controls (7 Cols) */}
-          <div className="lg:col-span-7 space-y-8 bg-white p-6 sm:p-8 rounded-3xl border border-sand-200/80 shadow-luxury">
-            {/* Step 1: Swing Model */}
-            <div>
-              <div className="flex items-center justify-between mb-3">
-                <span className="text-xs font-bold uppercase tracking-wider text-[#844F19]">
-                  Step 1: Choose Structure Model
-                </span>
-                <span className="text-xs text-[#5D5D5D]">Select 1</span>
-              </div>
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                {modelOptions.map((opt) => (
-                  <button
-                    key={opt.id}
-                    onClick={() => setModel(opt.id)}
-                    className={`text-left p-4 rounded-2xl border transition-all duration-300 ${
-                      model === opt.id
-                        ? "bg-sand-100/90 border-gold-500 shadow-sm ring-1 ring-gold-400"
-                        : "bg-white border-sand-200 hover:border-sand-300"
-                    }`}
-                  >
-                    <div className="flex items-center justify-between">
-                      <span className="font-semibold text-sm text-[#1A1816]">
-                        {opt.name}
-                      </span>
-                      {model === opt.id && (
-                        <Check className="w-4 h-4 text-gold-600" />
-                      )}
-                    </div>
-                    <p className="mt-1 text-xs text-[#6D6D6D] line-clamp-2">
-                      {opt.description}
-                    </p>
-                  </button>
-                ))}
-              </div>
-            </div>
+  //       {/* Configurator Grid */}
+  //       <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+  //         {/* Left Customization Controls (7 Cols) */}
+  //         <div className="lg:col-span-7 space-y-8 bg-white p-6 sm:p-8 rounded-3xl border border-sand-200/80 shadow-luxury">
+  //           {/* Step 1: Swing Model */}
+  //           <div>
+  //             <div className="flex items-center justify-between mb-3">
+  //               <span className="text-xs font-bold uppercase tracking-wider text-[#844F19]">
+  //                 Step 1: Choose Structure Model
+  //               </span>
+  //               <span className="text-xs text-[#5D5D5D]">Select 1</span>
+  //             </div>
+  //             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+  //               {modelOptions.map((opt) => (
+  //                 <button
+  //                   key={opt.id}
+  //                   onClick={() => setModel(opt.id)}
+  //                   className={`text-left p-4 rounded-2xl border transition-all duration-300 ${
+  //                     model === opt.id
+  //                       ? "bg-sand-100/90 border-gold-500 shadow-sm ring-1 ring-gold-400"
+  //                       : "bg-white border-sand-200 hover:border-sand-300"
+  //                   }`}
+  //                 >
+  //                   <div className="flex items-center justify-between">
+  //                     <span className="font-semibold text-sm text-[#1A1816]">
+  //                       {opt.name}
+  //                     </span>
+  //                     {model === opt.id && (
+  //                       <Check className="w-4 h-4 text-gold-600" />
+  //                     )}
+  //                   </div>
+  //                   <p className="mt-1 text-xs text-[#6D6D6D] line-clamp-2">
+  //                     {opt.description}
+  //                   </p>
+  //                 </button>
+  //               ))}
+  //             </div>
+  //           </div>
 
-            {/* Step 2: Metal Finish */}
-            <div>
-              <div className="flex items-center justify-between mb-3">
-                <span className="text-xs font-bold uppercase tracking-wider text-[#844F19]">
-                  Step 2: Metal Framework Finish
-                </span>
-                <span className="text-xs text-[#5D5D5D]">Powder coated & lacquered</span>
-              </div>
-              <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
-                {finishOptions.map((opt) => (
-                  <button
-                    key={opt.id}
-                    onClick={() => setFinish(opt.id)}
-                    className={`p-3 rounded-2xl border text-center transition-all ${
-                      finish === opt.id
-                        ? "bg-sand-100 border-gold-500 ring-1 ring-gold-400"
-                        : "bg-white border-sand-200 hover:border-sand-300"
-                    }`}
-                  >
-                    <div
-                      className="w-8 h-8 rounded-full mx-auto mb-2 border border-black/10 shadow-inner"
-                      style={{ backgroundColor: opt.color }}
-                    />
-                    <span className="block text-xs font-semibold text-[#1A1816]">
-                      {opt.name}
-                    </span>
-                    <span className="text-[10px] text-[#6D6D6D]">
-                      {opt.price === 0 ? "Included" : `+₹${opt.price}`}
-                    </span>
-                  </button>
-                ))}
-              </div>
-            </div>
+  //           {/* Step 2: Metal Finish */}
+  //           <div>
+  //             <div className="flex items-center justify-between mb-3">
+  //               <span className="text-xs font-bold uppercase tracking-wider text-[#844F19]">
+  //                 Step 2: Metal Framework Finish
+  //               </span>
+  //               <span className="text-xs text-[#5D5D5D]">Powder coated & lacquered</span>
+  //             </div>
+  //             <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
+  //               {finishOptions.map((opt) => (
+  //                 <button
+  //                   key={opt.id}
+  //                   onClick={() => setFinish(opt.id)}
+  //                   className={`p-3 rounded-2xl border text-center transition-all ${
+  //                     finish === opt.id
+  //                       ? "bg-sand-100 border-gold-500 ring-1 ring-gold-400"
+  //                       : "bg-white border-sand-200 hover:border-sand-300"
+  //                   }`}
+  //                 >
+  //                   <div
+  //                     className="w-8 h-8 rounded-full mx-auto mb-2 border border-black/10 shadow-inner"
+  //                     style={{ backgroundColor: opt.color }}
+  //                   />
+  //                   <span className="block text-xs font-semibold text-[#1A1816]">
+  //                     {opt.name}
+  //                   </span>
+  //                   <span className="text-[10px] text-[#6D6D6D]">
+  //                     {opt.price === 0 ? "Included" : `+₹${opt.price}`}
+  //                   </span>
+  //                 </button>
+  //               ))}
+  //             </div>
+  //           </div>
 
-            {/* Step 3: Base Plank Material */}
-            <div>
-              <div className="flex items-center justify-between mb-3">
-                <span className="text-xs font-bold uppercase tracking-wider text-[#844F19]">
-                  Step 3: Seating Base Material
-                </span>
-                <span className="text-xs text-[#5D5D5D]">Solid seasoned core</span>
-              </div>
-              <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
-                {seatOptions.map((opt) => (
-                  <button
-                    key={opt.id}
-                    onClick={() => setSeat(opt.id)}
-                    className={`p-3 rounded-2xl border text-center transition-all ${
-                      seat === opt.id
-                        ? "bg-sand-100 border-gold-500 ring-1 ring-gold-400"
-                        : "bg-white border-sand-200 hover:border-sand-300"
-                    }`}
-                  >
-                    <span className="block text-xs font-semibold text-[#1A1816]">
-                      {opt.name}
-                    </span>
-                    <span className="text-[10px] text-[#6D6D6D] mt-1 block">
-                      {opt.price === 0 ? "Standard" : `+₹${opt.price}`}
-                    </span>
-                  </button>
-                ))}
-              </div>
-            </div>
+  //           {/* Step 3: Base Plank Material */}
+  //           <div>
+  //             <div className="flex items-center justify-between mb-3">
+  //               <span className="text-xs font-bold uppercase tracking-wider text-[#844F19]">
+  //                 Step 3: Seating Base Material
+  //               </span>
+  //               <span className="text-xs text-[#5D5D5D]">Solid seasoned core</span>
+  //             </div>
+  //             <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
+  //               {seatOptions.map((opt) => (
+  //                 <button
+  //                   key={opt.id}
+  //                   onClick={() => setSeat(opt.id)}
+  //                   className={`p-3 rounded-2xl border text-center transition-all ${
+  //                     seat === opt.id
+  //                       ? "bg-sand-100 border-gold-500 ring-1 ring-gold-400"
+  //                       : "bg-white border-sand-200 hover:border-sand-300"
+  //                   }`}
+  //                 >
+  //                   <span className="block text-xs font-semibold text-[#1A1816]">
+  //                     {opt.name}
+  //                   </span>
+  //                   <span className="text-[10px] text-[#6D6D6D] mt-1 block">
+  //                     {opt.price === 0 ? "Standard" : `+₹${opt.price}`}
+  //                   </span>
+  //                 </button>
+  //               ))}
+  //             </div>
+  //           </div>
 
-            {/* Step 4: Cushion Fabric & Color */}
-            <div>
-              <div className="flex items-center justify-between mb-3">
-                <span className="text-xs font-bold uppercase tracking-wider text-[#844F19]">
-                  Step 4: Cushion Color & Fabric
-                </span>
-                <span className="text-xs text-[#5D5D5D]">Hydrophobic & stain-resistant</span>
-              </div>
-              <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
-                {fabricOptions.map((opt) => (
-                  <button
-                    key={opt.id}
-                    onClick={() => setFabric(opt.id)}
-                    className={`p-3 rounded-2xl border text-center transition-all ${
-                      fabric === opt.id
-                        ? "bg-sand-100 border-gold-500 ring-1 ring-gold-400"
-                        : "bg-white border-sand-200 hover:border-sand-300"
-                    }`}
-                  >
-                    <div
-                      className="w-7 h-7 rounded-full mx-auto mb-2 border border-black/15 shadow-sm"
-                      style={{ backgroundColor: opt.color }}
-                    />
-                    <span className="block text-xs font-semibold text-[#1A1816]">
-                      {opt.name}
-                    </span>
-                  </button>
-                ))}
-              </div>
-            </div>
+  //           {/* Step 4: Cushion Fabric & Color */}
+  //           <div>
+  //             <div className="flex items-center justify-between mb-3">
+  //               <span className="text-xs font-bold uppercase tracking-wider text-[#844F19]">
+  //                 Step 4: Cushion Color & Fabric
+  //               </span>
+  //               <span className="text-xs text-[#5D5D5D]">Hydrophobic & stain-resistant</span>
+  //             </div>
+  //             <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
+  //               {fabricOptions.map((opt) => (
+  //                 <button
+  //                   key={opt.id}
+  //                   onClick={() => setFabric(opt.id)}
+  //                   className={`p-3 rounded-2xl border text-center transition-all ${
+  //                     fabric === opt.id
+  //                       ? "bg-sand-100 border-gold-500 ring-1 ring-gold-400"
+  //                       : "bg-white border-sand-200 hover:border-sand-300"
+  //                   }`}
+  //                 >
+  //                   <div
+  //                     className="w-7 h-7 rounded-full mx-auto mb-2 border border-black/15 shadow-sm"
+  //                     style={{ backgroundColor: opt.color }}
+  //                   />
+  //                   <span className="block text-xs font-semibold text-[#1A1816]">
+  //                     {opt.name}
+  //                   </span>
+  //                 </button>
+  //               ))}
+  //             </div>
+  //           </div>
 
-            {/* Step 5: Chain Ornamentation */}
-            <div>
-              <div className="flex items-center justify-between mb-3">
-                <span className="text-xs font-bold uppercase tracking-wider text-[#844F19]">
-                  Step 5: Suspension Chain Type
-                </span>
-                <span className="text-xs text-[#5D5D5D]">Load rated with bearings</span>
-              </div>
-              <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
-                {chainOptions.map((opt) => (
-                  <button
-                    key={opt.id}
-                    onClick={() => setChain(opt.id)}
-                    className={`p-3 rounded-2xl border text-left transition-all ${
-                      chain === opt.id
-                        ? "bg-sand-100 border-gold-500 ring-1 ring-gold-400"
-                        : "bg-white border-sand-200 hover:border-sand-300"
-                    }`}
-                  >
-                    <span className="block text-xs font-semibold text-[#1A1816]">
-                      {opt.name}
-                    </span>
-                    <span className="text-[10px] text-gold-700 font-medium mt-1 block">
-                      +₹{opt.price}
-                    </span>
-                  </button>
-                ))}
-              </div>
-            </div>
-          </div>
+  //           {/* Step 5: Chain Ornamentation */}
+  //           <div>
+  //             <div className="flex items-center justify-between mb-3">
+  //               <span className="text-xs font-bold uppercase tracking-wider text-[#844F19]">
+  //                 Step 5: Suspension Chain Type
+  //               </span>
+  //               <span className="text-xs text-[#5D5D5D]">Load rated with bearings</span>
+  //             </div>
+  //             <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
+  //               {chainOptions.map((opt) => (
+  //                 <button
+  //                   key={opt.id}
+  //                   onClick={() => setChain(opt.id)}
+  //                   className={`p-3 rounded-2xl border text-left transition-all ${
+  //                     chain === opt.id
+  //                       ? "bg-sand-100 border-gold-500 ring-1 ring-gold-400"
+  //                       : "bg-white border-sand-200 hover:border-sand-300"
+  //                   }`}
+  //                 >
+  //                   <span className="block text-xs font-semibold text-[#1A1816]">
+  //                     {opt.name}
+  //                   </span>
+  //                   <span className="text-[10px] text-gold-700 font-medium mt-1 block">
+  //                     +₹{opt.price}
+  //                   </span>
+  //                 </button>
+  //               ))}
+  //             </div>
+  //           </div>
+  //         </div>
 
-          {/* Right Live Summary & Action Box (5 Cols) */}
-          <div className="lg:col-span-5 sticky top-28 space-y-6">
-            <div className="rounded-3xl bg-[#1A1816] text-[#FDFBF7] p-6 sm:p-8 border border-gold-500/30 shadow-2xl overflow-hidden relative">
-              {/* Subtle Ambient Light */}
-              <div className="absolute top-0 right-0 w-48 h-48 bg-gold-500/10 rounded-full blur-3xl pointer-events-none" />
+  //         {/* Right Live Summary & Action Box (5 Cols) */}
+  //         <div className="lg:col-span-5 sticky top-28 space-y-6">
+  //           <div className="rounded-3xl bg-[#1A1816] text-[#FDFBF7] p-6 sm:p-8 border border-gold-500/30 shadow-2xl overflow-hidden relative">
+  //             {/* Subtle Ambient Light */}
+  //             <div className="absolute top-0 right-0 w-48 h-48 bg-gold-500/10 rounded-full blur-3xl pointer-events-none" />
 
-              {/* Dynamic Preview Image */}
-              <div className="relative h-56 rounded-2xl overflow-hidden mb-6 border border-white/10 bg-black/40">
-                <Image
-                  src={currentModel.image}
-                  alt={currentModel.name}
-                  fill
-                  className="object-cover object-center"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent" />
-                <div className="absolute bottom-3 left-4 right-4 flex items-center justify-between">
-                  <span className="text-xs font-bold px-3 py-1 rounded-full bg-white/20 backdrop-blur border border-white/20 text-white">
-                    {currentModel.name}
-                  </span>
-                  <span className="text-xs text-gold-400 font-mono font-semibold">
-                    Live Specification
-                  </span>
-                </div>
-              </div>
+  //             {/* Dynamic Preview Image */}
+  //             <div className="relative h-56 rounded-2xl overflow-hidden mb-6 border border-white/10 bg-black/40">
+  //               <Image
+  //                 src={currentModel.image}
+  //                 alt={currentModel.name}
+  //                 fill
+  //                 className="object-cover object-center"
+  //               />
+  //               <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent" />
+  //               <div className="absolute bottom-3 left-4 right-4 flex items-center justify-between">
+  //                 <span className="text-xs font-bold px-3 py-1 rounded-full bg-white/20 backdrop-blur border border-white/20 text-white">
+  //                   {currentModel.name}
+  //                 </span>
+  //                 <span className="text-xs text-gold-400 font-mono font-semibold">
+  //                   Live Specification
+  //                 </span>
+  //               </div>
+  //             </div>
 
-              {/* Specifications List */}
-              <div className="space-y-3 text-xs border-b border-white/10 pb-5">
-                <div className="flex items-center justify-between text-sand-300">
-                  <span>Selected Model:</span>
-                  <span className="font-semibold text-white">{currentModel.name}</span>
-                </div>
-                <div className="flex items-center justify-between text-sand-300">
-                  <span>Metal Finish:</span>
-                  <span className="font-semibold text-gold-300">{currentFinish.name}</span>
-                </div>
-                <div className="flex items-center justify-between text-sand-300">
-                  <span>Base Wood:</span>
-                  <span className="font-semibold text-white">{currentSeat.name}</span>
-                </div>
-                <div className="flex items-center justify-between text-sand-300">
-                  <span>Cushion Upholstery:</span>
-                  <span className="font-semibold text-white">{currentFabric.name}</span>
-                </div>
-                <div className="flex items-center justify-between text-sand-300">
-                  <span>Suspension Chain:</span>
-                  <span className="font-semibold text-white">{currentChain.name}</span>
-                </div>
-              </div>
+  //             {/* Specifications List */}
+  //             <div className="space-y-3 text-xs border-b border-white/10 pb-5">
+  //               <div className="flex items-center justify-between text-sand-300">
+  //                 <span>Selected Model:</span>
+  //                 <span className="font-semibold text-white">{currentModel.name}</span>
+  //               </div>
+  //               <div className="flex items-center justify-between text-sand-300">
+  //                 <span>Metal Finish:</span>
+  //                 <span className="font-semibold text-gold-300">{currentFinish.name}</span>
+  //               </div>
+  //               <div className="flex items-center justify-between text-sand-300">
+  //                 <span>Base Wood:</span>
+  //                 <span className="font-semibold text-white">{currentSeat.name}</span>
+  //               </div>
+  //               <div className="flex items-center justify-between text-sand-300">
+  //                 <span>Cushion Upholstery:</span>
+  //                 <span className="font-semibold text-white">{currentFabric.name}</span>
+  //               </div>
+  //               <div className="flex items-center justify-between text-sand-300">
+  //                 <span>Suspension Chain:</span>
+  //                 <span className="font-semibold text-white">{currentChain.name}</span>
+  //               </div>
+  //             </div>
 
-              {/* Estimated Pricing */}
-              <div className="pt-5 flex items-baseline justify-between">
-                <div>
-                  <span className="text-[11px] uppercase tracking-wider text-sand-400 block font-semibold">
-                    Estimated Workshop Price
-                  </span>
-                  <span className="text-3xl font-bold font-serif text-gold-gradient">
-                    ₹{estimatedTotal.toLocaleString()}
-                  </span>
-                  <span className="text-[11px] text-sand-400 block mt-0.5">
-                    *Excludes GST & freight, includes ceiling anchor kit
-                  </span>
-                </div>
-              </div>
+  //             {/* Estimated Pricing */}
+  //             <div className="pt-5 flex items-baseline justify-between">
+  //               <div>
+  //                 <span className="text-[11px] uppercase tracking-wider text-sand-400 block font-semibold">
+  //                   Estimated Workshop Price
+  //                 </span>
+  //                 <span className="text-3xl font-bold font-serif text-gold-gradient">
+  //                   ₹{estimatedTotal.toLocaleString()}
+  //                 </span>
+  //                 <span className="text-[11px] text-sand-400 block mt-0.5">
+  //                   *Excludes GST & freight, includes ceiling anchor kit
+  //                 </span>
+  //               </div>
+  //             </div>
 
-              {/* WhatsApp Call to Action */}
-              <div className="mt-6 flex flex-col gap-3">
-                <button
-                  onClick={handleSendWhatsApp}
-                  className="w-full py-4 rounded-full bg-gradient-to-r from-gold-500 via-gold-400 to-gold-600 text-[#181614] font-bold text-sm tracking-wide shadow-lg hover:shadow-glow hover:scale-[1.01] active:scale-[0.99] transition-all flex items-center justify-center gap-2"
-                >
-                  <Send className="w-4 h-4" />
-                  <span>Send Specification to WhatsApp</span>
-                </button>
-                <a
-                  href="#inquire"
-                  className="w-full py-3 rounded-full bg-white/10 hover:bg-white/15 text-sand-200 text-xs font-semibold text-center transition-colors"
-                >
-                  Or Request Custom Sizing Site Visit
-                </a>
-              </div>
+  //             {/* WhatsApp Call to Action */}
+  //             <div className="mt-6 flex flex-col gap-3">
+  //               <button
+  //                 onClick={handleSendWhatsApp}
+  //                 className="w-full py-4 rounded-full bg-gradient-to-r from-gold-500 via-gold-400 to-gold-600 text-[#181614] font-bold text-sm tracking-wide shadow-lg hover:shadow-glow hover:scale-[1.01] active:scale-[0.99] transition-all flex items-center justify-center gap-2"
+  //               >
+  //                 <Send className="w-4 h-4" />
+  //                 <span>Send Specification to WhatsApp</span>
+  //               </button>
+  //               <a
+  //                 href="#inquire"
+  //                 className="w-full py-3 rounded-full bg-white/10 hover:bg-white/15 text-sand-200 text-xs font-semibold text-center transition-colors"
+  //               >
+  //                 Or Request Custom Sizing Site Visit
+  //               </a>
+  //             </div>
 
-              {/* Trust Tagline */}
-              <div className="mt-5 pt-4 border-t border-white/10 flex items-center justify-center gap-2 text-[11px] text-sand-300">
-                <ShieldCheck className="w-3.5 h-3.5 text-gold-400" />
-                <span>100% Custom Made in Gujarat • Direct Factory Pricing</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-  );
+  //             {/* Trust Tagline */}
+  //             <div className="mt-5 pt-4 border-t border-white/10 flex items-center justify-center gap-2 text-[11px] text-sand-300">
+  //               <ShieldCheck className="w-3.5 h-3.5 text-gold-400" />
+  //               <span>100% Custom Made in Gujarat • Direct Factory Pricing</span>
+  //             </div>
+  //           </div>
+  //         </div>
+  //       </div>
+  //     </div>
+  //   </section>
+  // );
 }

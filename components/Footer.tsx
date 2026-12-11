@@ -115,10 +115,10 @@ export default function Footer() {
               </div>
             </div>
 
-            {/* Col 3: Signature Collections */}
+            {/* Col 3: Our Swings */}
             <div>
               <h4 className="font-serif text-sm font-bold uppercase tracking-wider text-gold-400 mb-4">
-                Collections
+                Our Swings
               </h4>
               <ul className="space-y-2.5 text-xs text-sand-300">
                 <li>
@@ -146,18 +146,18 @@ export default function Footer() {
                     The Minimalist Orbit (Pod Swing)
                   </a>
                 </li>
-                <li>
+                {/* <li>
                   <a href="#customizer" className="text-gold-400 hover:underline">
                     Custom Dimension Fabrication →
                   </a>
-                </li>
+                </li> */}
               </ul>
             </div>
 
-            {/* Col 4: Engineering & Safety */}
+            {/* Col 4: Strength & Safety */}
             <div>
               <h4 className="font-serif text-sm font-bold uppercase tracking-wider text-gold-400 mb-4">
-                Engineering
+                Strength &amp; Safety
               </h4>
               <ul className="space-y-2.5 text-xs text-sand-300">
                 <li>

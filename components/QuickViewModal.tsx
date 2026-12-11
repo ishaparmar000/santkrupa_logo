@@ -1,9 +1,9 @@
 "use client";
 
 import React from "react";
-import Image from "next/image";
 import { X, Check, ShieldCheck, Phone, Send, Sparkles, Scale, Maximize2 } from "lucide-react";
 import { SwingProduct } from "../data/siteData";
+import ProductImageCarousel from "./ProductImageCarousel";
 
 interface QuickViewModalProps {
   product: SwingProduct | null;
@@ -36,13 +36,12 @@ export default function QuickViewModal({ product, onClose }: QuickViewModalProps
         <div className="grid grid-cols-1 md:grid-cols-2">
           {/* Product Image Column */}
           <div className="relative min-h-[300px] md:min-h-full bg-sand-100">
-            <Image
-              src={product.image}
+            <ProductImageCarousel
+              image={product.image}
+              images={product.images}
               alt={product.name}
-              fill
-              className="object-cover object-center"
             />
-            <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent md:hidden" />
+            <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent md:hidden pointer-events-none" />
             <div className="absolute top-4 left-4 z-10">
               <span className="px-3.5 py-1 rounded-full text-xs font-semibold bg-[#1A1816]/90 backdrop-blur text-gold-300 border border-gold-400/30">
                 {product.categoryLabel}
@@ -118,7 +117,7 @@ export default function QuickViewModal({ product, onClose }: QuickViewModalProps
                 className="w-full py-3.5 rounded-full bg-[#1A1816] hover:bg-gold-600 text-[#FDFBF7] font-semibold text-xs sm:text-sm transition-all flex items-center justify-center gap-2 shadow-md"
               >
                 <Send className="w-4 h-4 text-gold-400" />
-                <span>Inquire via WhatsApp</span>
+                <span>Inquiry via WhatsApp</span>
               </button>
 
               <button

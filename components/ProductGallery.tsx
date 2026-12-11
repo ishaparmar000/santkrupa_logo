@@ -1,7 +1,6 @@
 "use client";
 
 import React, { useState } from "react";
-import Image from "next/image";
 import { motion } from "framer-motion";
 import {
   Sparkles,
@@ -13,6 +12,7 @@ import {
   Tag,
 } from "lucide-react";
 import { PRODUCTS, SwingProduct } from "../data/siteData";
+import ProductImageCarousel from "./ProductImageCarousel";
 
 interface ProductGalleryProps {
   onSelectProduct: (product: SwingProduct) => void;
@@ -22,11 +22,13 @@ export default function ProductGallery({ onSelectProduct }: ProductGalleryProps)
   const [activeFilter, setActiveFilter] = useState<string>("all");
 
   const categories = [
-    { id: "all", label: "All Masterpieces" },
-    { id: "ceiling", label: "Ceiling Hanging Jhulas" },
-    { id: "standalone", label: "Standalone Garden Swings" },
-    { id: "balcony", label: "Luxury Balcony Series" },
-    { id: "heritage", label: "Heritage Daybeds" },
+    { id: "all", label: "All Swings" },
+   // { id: "ceiling", label: "Ceiling Hanging Jhulas" },
+   { id: "indoor", label: "Indoor Jhulas" },
+   { id: "outdoor", label: "Outdoor Jhulas" },
+   // { id: "standalone", label: "Standalone Garden Swings" },
+    // { id: "balcony", label: "Luxury Balcony Series" },
+    // { id: "heritage", label: "Heritage Daybeds" },
   ];
 
   const filteredProducts =
@@ -49,7 +51,7 @@ export default function ProductGallery({ onSelectProduct }: ProductGalleryProps)
             className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-sand-200/70 border border-gold-300/50 text-[#844F19] text-xs font-semibold tracking-wider uppercase mb-3"
           >
             <Sparkles className="w-3.5 h-3.5 text-gold-600" />
-            <span>The Signature Portfolio</span>
+            <span>Our Swing Collection</span>
           </motion.div>
           <motion.h2
             initial={{ opacity: 0, y: 20 }}
@@ -58,7 +60,7 @@ export default function ProductGallery({ onSelectProduct }: ProductGalleryProps)
             transition={{ delay: 0.1 }}
             className="font-serif text-3xl sm:text-4xl md:text-5xl font-bold text-[#1A1816] tracking-tight"
           >
-            Handcrafted Luxury Swings for Discerning Homes
+            Handmade Swings for Every Home
           </motion.h2>
           <motion.p
             initial={{ opacity: 0, y: 20 }}
@@ -67,7 +69,7 @@ export default function ProductGallery({ onSelectProduct }: ProductGalleryProps)
             transition={{ delay: 0.2 }}
             className="mt-4 text-base sm:text-lg text-[#5D5D5D] leading-relaxed font-light"
           >
-            Every piece is custom fabricated to your room dimensions, ceiling height, and interior aesthetic. Click any model to inspect structural specifications.
+            Every swing is custom-made for your room size, ceiling height, and home style. Click any swing to see full details.
           </motion.p>
         </div>
 
@@ -118,13 +120,13 @@ export default function ProductGallery({ onSelectProduct }: ProductGalleryProps)
                   }`}
                   onClick={() => onSelectProduct(product)}
                 >
-                  <Image
-                    src={product.image}
+                  <ProductImageCarousel
+                    image={product.image}
+                    images={product.images}
                     alt={product.name}
-                    fill
-                    className="object-cover object-center transition-transform duration-700 ease-out group-hover:scale-108 group-hover:brightness-95"
+                    imageClassName="object-cover object-center transition-transform duration-700 ease-out group-hover:scale-108 group-hover:brightness-95"
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-80 group-hover:opacity-60 transition-opacity" />
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-80 group-hover:opacity-60 transition-opacity pointer-events-none" />
 
                   {/* Top Badges */}
                   <div className="absolute top-4 left-4 right-4 flex items-center justify-between z-10">
@@ -168,9 +170,9 @@ export default function ProductGallery({ onSelectProduct }: ProductGalleryProps)
                         </p>
                       </div>
                       <div className="text-right">
-                        <span className="text-[11px] uppercase tracking-wider text-sand-400 font-semibold block">
+                        {/* <span className="text-[11px] uppercase tracking-wider text-sand-400 font-semibold block">
                           Starting at
-                        </span>
+                        </span> */}
                         <span className="text-lg sm:text-xl font-bold text-[#1A1816] font-serif">
                           {product.price}
                         </span>
@@ -200,7 +202,7 @@ export default function ProductGallery({ onSelectProduct }: ProductGalleryProps)
                       onClick={() => onSelectProduct(product)}
                       className="text-xs sm:text-sm font-semibold text-[#1A1816] hover:text-gold-600 flex items-center gap-1 transition-colors group/btn"
                     >
-                      <span>View Detailed Blueprint</span>
+                      <span>View Details</span>
                       <ArrowRight className="w-3.5 h-3.5 transition-transform group-hover/btn:translate-x-1 text-gold-500" />
                     </button>
 
@@ -222,7 +224,7 @@ export default function ProductGallery({ onSelectProduct }: ProductGalleryProps)
         </div>
 
         {/* Custom Sizing Banner */}
-        <motion.div
+        {/* <motion.div
           initial={{ opacity: 0, y: 25 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
@@ -230,22 +232,22 @@ export default function ProductGallery({ onSelectProduct }: ProductGalleryProps)
         >
           <div className="max-w-2xl">
             <span className="px-3 py-1 rounded-full text-xs font-semibold bg-gold-500/20 text-gold-300 border border-gold-500/30 uppercase tracking-wider">
-              Bespoke Workshop Capability
+              Custom Sizes Available
             </span>
             <h3 className="font-serif text-2xl sm:text-3xl font-bold mt-2 text-[#FDFBF7]">
-              Have a unique room layout or architect drawing?
+              Need a custom size or special design?
             </h3>
             <p className="mt-2 text-sm text-sand-300 font-light">
-              We fabricate custom curved frames, double-cantilever swings, duplex-height long chains, and branded residential project bulk orders.
+              We make custom-size swings, extra-long chains for high ceilings, and bulk orders for homes and apartments.
             </p>
           </div>
           <a
             href="#inquire"
             className="whitespace-nowrap px-7 py-3.5 rounded-full bg-gold-500 hover:bg-gold-400 text-[#181614] font-bold text-sm tracking-wide shadow-md hover:shadow-glow transition-all duration-300"
           >
-            Submit Custom Dimensions
+            Ask for Custom Size
           </a>
-        </motion.div>
+        </motion.div> */}
       </div>
     </section>
   );
