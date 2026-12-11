@@ -24,7 +24,7 @@ export const PRODUCTS: SwingProduct[] = [
     category: "ceiling",
     categoryLabel: "Ceiling Hanging",
     price: "₹48,500",
-    image: "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=1200&q=80",
+    image: "/images/dji_mimo_20261205_094002_0309_1796460879976_photo.jpg",
     loadCapacity: "450 KG Tested",
     dimensions: "5.5 ft x 2.5 ft x 2 ft",
     material: "Solid Burma Teakwood & Forged Brass",
